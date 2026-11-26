@@ -2,6 +2,11 @@
   background-color: #f4f4fd;
 }
 
+.team-page .container {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
 .team-title {
   font-weight: 700;
   font-size: 36px;
@@ -9,10 +14,29 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
+  margin-bottom: 72px;
+}
+
+.team-list {
+  display: flex;
 }
 
 .team-item {
   background-color: #fff;
+  width: calc((100% - 3 * 24px) / 4);
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
+
+.team-item:not(:last-child) {
+  margin-right: 24px;
+}
+
+.team-container {
+  padding: 32px 0px;
+  border-radius: 0 0 4px 4px;
 }
 
 .team-name {
