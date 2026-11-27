@@ -1,13 +1,14 @@
-.header {
-  padding: 24px 0px;
-}
-
 .header .container {
   display: flex;
 }
 
+.header {
+  border-bottom: 1px solid #e7e9fc;
+}
+
 .logo {
   margin-right: 76px;
+  padding: 24px 0px;
 }
 
 .main-nav-list {
@@ -16,7 +17,8 @@
   justify-content: flex-start;
   flex-direction: row;
   gap: 40px;
-  margin-right: 332px;
+  margin-right: 340px;
+  padding: 24px 0px;
 }
 
 .main-nav-link {
@@ -25,11 +27,13 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #2e2f42;
+  display: block;
 }
 
 .main-address-list {
   display: flex;
   gap: 40px;
+  padding: 24px 0px;
 }
 
 .main-nav-link:hover,

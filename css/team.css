@@ -1,8 +1,5 @@
 .team-page {
   background-color: #f4f4fd;
-}
-
-.team-page .container {
   padding-top: 120px;
   padding-bottom: 120px;
 }
@@ -28,6 +25,7 @@
     0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16),
     0 1px 6px 0 rgba(46, 47, 66, 0.08);
+  border-radius: 0 0 4px 4px;
 }
 
 .team-item:not(:last-child) {
@@ -35,7 +33,7 @@
 }
 
 .team-container {
-  padding: 32px 0px;
+  padding: 32px 16px;
   border-radius: 0 0 4px 4px;
 }
 

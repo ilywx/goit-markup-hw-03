@@ -1,4 +1,4 @@
-.portfolio-page .container {
+.portfolio-page {
   padding-top: 120px;
   padding-bottom: 120px;
 }
@@ -6,7 +6,6 @@
 .portfolio-list {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
   gap: 48px 24px;
 }
